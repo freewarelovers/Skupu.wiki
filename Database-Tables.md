@@ -4,8 +4,9 @@ Here we'll list all database tables and their properties / fields.
 
 Properties:
 * id
-* name
+* name / username
 * cover picture
+* email
 
 # Coupons
 
