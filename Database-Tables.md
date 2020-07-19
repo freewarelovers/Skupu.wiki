@@ -3,19 +3,22 @@ Here we'll list all database tables and their properties / fields.
 # Users
 
 Properties:
-* id
-* name / username
-* cover picture
-* email
+* [int] id
+* [text] name / username
+* [image] cover picture
+* [text] email
 
 # Coupons
 
 Properties:
-* id
-* ...
+* [int] id
+* [int] vendor-id
+* [text] discount - description of the discounted sum (e.g. $10 or 10% etc)
+* [text] code (optional)
+* [date] expiration-date (optional)
 
 # Vendors
 
 Properties:
-* id
+* [int] id
 * ...
