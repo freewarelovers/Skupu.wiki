@@ -3,3 +3,4 @@ Skupu is an online platform, where people can store, discover and exchange digit
 # Pages
 * [Objects](Objects)
 * [Database Tables](Database-Tables)
+* [UI/UX](UI-UX)
